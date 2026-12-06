@@ -2,7 +2,7 @@
 	"source": "builtin",
 	"applications": [
 		{
-			"app_key": "i5ucc.randomnumberosc",
+			"app_key": "unsignedcat.randomnumberosc",
 			"launch_type": "binary",
 			"binary_path_windows": "./RandomNumber_OSC_NoConsole.exe",
 			"is_dashboard_overlay": true,
